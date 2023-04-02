@@ -1,0 +1,10 @@
+## Welcome to the HuePlex wiki page!
+
+HuePlex is a connector application for controlling Philips Hue lighting using Plex webhooks. Actions like play, pause, stop, & resume will trigger lighting scenes through a Hue bridge. HuePlex uses a graphical web interface for setting up multiple Plex client profiles which can be fine-tuned down to individual Plex users and media types.
+
+## Getting Started
+
+* Installation
+* User Guide
+* FAQ
+* Contributing
