@@ -13,7 +13,13 @@ Docker images for HuePlex can be found at: [chadwpalm/HuePlex](https://hub.docke
 |develop|The latest development release|
 |develop-#.#.#.#|Development release by version number|
 
-The **latest** tag will always be the latest stable release
+The **latest** tag will always be the latest stable release. You can also run images that are of a particular version number. These will simple show the version number. The **develop** tag will be the latest development release. Development releases will have newer features to be tested, but cannot be guaranteed to be stable. Earlier development releases can be also be used and they contain a version number preceded by the word **develop**.
+
+### Usage
+
+#### test
+
+
 
 ## Native
 
