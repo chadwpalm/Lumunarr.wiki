@@ -1,3 +1,5 @@
+
+
 ## Docker
 
 ### Location
@@ -39,9 +41,24 @@ docker run -d \
 |-p|\<host port>:\<container port><br />The port on the left of the colon will be the port the browser and Plex will see when accessing<br />the UI and webhooks. The right of the colon is the port within the container. This should always<br />be **3939** as that is the port the Node server runs on.|
 |--restart|Docker [restart behavior](https://docs.docker.com/engine/reference/commandline/run/#restart).|
 
-Note: Even though the config file is typically not be accessed by any other software (though this does not discourage anyone who wants to write one), setting the `PUID` and `GUID` variables to match the host's user and group can help resolve any permission issues.
+Note: Even though the config file is typically not accessed by any other software (though this does not discourage anyone who wants to write one), setting the `PUID` and `GUID` variables to match the host's user and group can help resolve any permission issues.
 
 #### docker compose
+```
+  hueplex:
+    image: chadwpalm/hueplex:develop
+    container_name: hueplex
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=America/Los_Angeles
+    ports:
+      - 3939:3939
+    volumes:
+      - /path/to/config:/config
+    restart: unless-stopped
+```
+
 
 ## Native
 
