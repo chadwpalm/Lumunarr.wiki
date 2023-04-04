@@ -29,6 +29,14 @@ docker run -d \
   --restart unless-stopped \
   chadwpalm/hueplex:latest
 ```
+|Param|Description|
+|------|---|
+|--name|The name you want to give to the container|
+|-e PUID|The user id for the settings file|
+|-e GUID|The group id for the settings file|
+|-e TZ|Sets the time zone for the logs|
+|-v|\<path to config on host>:\<path to config in container><br />The left of the colon will be the path to the config on the host machine. The right of the colon will be the path of the config in the container. This should always be **/config**|
+|-p|\<host port>:\<container port><br />The port on the left of the colon will be the port the browser and Plex will see when accessing the UI and webhooks. The right of the colon is the port within the container. This should always be **3939** as that is the port the Node server runs on.|
 
 ## Native
 
