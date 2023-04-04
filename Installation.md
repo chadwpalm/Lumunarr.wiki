@@ -2,7 +2,7 @@
 
 To run HuePlex natively, you will need to install [Node JS](https://nodejs.org/) on to your machine. Node 18.15.0 LTS is the version this application was created to be run on, but it is possible that older versions could still work.
 
-Even though HuePlex was meant to be ran through a Docker container, it can still be ran natively on Windows, Linux, and MacOS. Shell scripts have been included to aid in the running of the application
+Even though HuePlex was meant to be ran through a Docker container, it can still be ran natively on Windows, Linux, and MacOS. Shell scripts have been included to aid in the running of the application.
 
 ### Windows
 
@@ -53,5 +53,19 @@ $ npm install
 $ npm run build
 $ cd ..
 $ npm install
+$ mkdir /config
 $ sh start.sh
 ```
+
+HuePlex stores its settings file in the /config of your system. This may cause permission issues when starting up the application for the first time. HuePlex will first attempt to create the /config directory and then create the settings initial file in that directory. The application may not be able to create the folder if it is ran by a non-root account. You may need to create the directory manually first before starting the application for the first time. HuePlex will take in PUID and PGID environment variables on start up and set the settings file to those IDs. If you don't supply IDs, HuePlex will set the settings file to the same account IDs that the application is ran from.
+
+### Run as Background Process
+
+Running HuePlex using the instuction above will start up the application, but the terminal window it is ran from will need to stay open. You can run HuePlex as a background process, but this document will not go into details on how to set it up to do that.
+
+Here are some suggested solutions that might help you in this matter:
+
+* [Systemd](https://stackoverflow.com/a/29042953/339122) (Linux)
+* [Launchd](https://stackoverflow.com/a/25998406/339122) (Mac)
+* [node-windows](https://stackoverflow.com/a/15616912/339122) (Windows)
+* [PM2](https://stackoverflow.com/a/17005935/339122) (Node.js)
