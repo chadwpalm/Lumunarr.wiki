@@ -1,3 +1,20 @@
+## Docker
+
+### Location
+
+Docker images for HuePlex can be found at: [chadwpalm/HuePlex](https://hub.docker.com/repository/docker/chadwpalm/hueplex)
+
+### Tags
+
+|Tags|Description|
+|--|--|
+|latest|The latest stable release|
+|#.#.#.#|Stable releases by version number|
+|develop|The latest development release|
+|develop-#.#.#.#|Development release by version number|
+
+The **latest** tag will always be the latest stable release
+
 ## Native
 
 To run HuePlex natively, you will need to install [Node JS](https://nodejs.org/) on to your machine. Node 18.15.0 LTS is the version this application was created to be run on, but it is possible that older versions could still work.
@@ -12,11 +29,11 @@ If you wish to install git and clone from the command line, navigate to the pare
 
 Mainline Branch:
 
-`git clone https://github.com/chadwpalm/HuePlex.git -b main`
+    git clone https://github.com/chadwpalm/HuePlex.git -b main
 
 Development Branch:
 
-`git clone https://github.com/chadwpalm/HuePlex.git -b develop`
+    git clone https://github.com/chadwpalm/HuePlex.git -b develop
 
 Once you have cloned or unzipped HuePlex into the HuePlex directory, you will need to install the necessary node modules for both the frontend and the backend of the application. Then you will need to build the frontend into a single static page which will be served by the backend Node server.
 
@@ -38,11 +55,11 @@ If you wish to install git and clone from the command line, navigate to the pare
 
 Mainline Branch:
 
-`git clone https://github.com/chadwpalm/HuePlex.git -b main`
+    git clone https://github.com/chadwpalm/HuePlex.git -b main
 
 Development Branch:
 
-`git clone https://github.com/chadwpalm/HuePlex.git -b develop`
+    git clone https://github.com/chadwpalm/HuePlex.git -b develop
 
 Once you have cloned or unzipped HuePlex into the HuePlex directory, you will need to install the necessary node modules for both the frontend and the backend of the application. Then you will need to build the frontend into a single static page which will be served by the backend Node server.
 
