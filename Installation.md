@@ -1,4 +1,4 @@
-
+HuePlex comes pre-built as a Docker image and is the preferred way to run the application, but there are also instructions included if you wish to download the source and run it natively on your device.
 
 ## Docker
 
