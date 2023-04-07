@@ -12,3 +12,6 @@ When the application starts up for the first time a new settings file will be cr
 
 * All Plex-related information within HuePlex is driven by the information contained in the Plex account you log in with. This means that HuePlex will only be able to access Plex clients that have been authorized to your account. These will be clients that you have used your account to log into. Simply put, if you want to control a particular client, you will need to be logged into that client with the same account that you are logged into HuePlex with.
 
+### Hue Bridge Setup
+
+After logging in to your Plex account, you will be forced to setup your Hue bridge. 
