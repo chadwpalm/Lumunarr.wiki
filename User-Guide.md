@@ -14,4 +14,4 @@ When the application starts up for the first time a new settings file will be cr
 
 ### Hue Bridge Setup
 
-After logging in to your Plex account, you will be forced to setup your Hue bridge. 
+After logging in to your Plex account, you will be directed to setup your Hue bridge. At this point the 
