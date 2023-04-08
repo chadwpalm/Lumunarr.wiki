@@ -14,4 +14,10 @@ When the application starts up for the first time a new settings file will be cr
 
 ### Hue Bridge Setup
 
-After logging in to your Plex account, you will be directed to setup your Hue bridge. At this point the 
+After logging in to your Plex account, you will be directed to setup your Hue bridge. At this point the **Clients** and **Server** pages will not be accessible since they are dependent on the application being able to talk to the Hue bridge.
+
+You can initiate a search for bridges by pressing the **Search** button. You will then be presented with a list of bridges that were found on your network (or no bridges found if it can't find any).
+
+```
+It is recommended that you assign your Hue bridge with a static IP address in your network router. This will prevent HuePlex from failing to work if your bridge's IP address changes. If it does change, you will need to remove and re-add the bridge from the **Bridge** page.
+```
