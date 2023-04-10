@@ -25,3 +25,9 @@ Select which bridge you wish to attach to HuePlex.
 Once the bridge is selected you will be prompted to link the bridge via the bridge's link button. After clicking the **Press Me** button on the screen you will have 10 seconds to press the link button on the Hue bridge. If you see **HuePlex is linked to Hue Bridge** that means you have successfully linked the bridge. If at any time you wish to unlink the bridge, go back to the **Bridge** page and click **Remove Bridge**.
 
 ## Creating a Client Profile
+
+The **Client** page is where client profiles are created and stored as visual cards which can later be edited or deleted.
+
+### Add New Profile
+
+To create a new profile, click the card with a plus sign in the middle.
