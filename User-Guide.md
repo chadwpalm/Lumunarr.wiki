@@ -34,4 +34,21 @@ To create a new profile, click the card with a plus sign in the middle. A series
 
 #### Client
 
-This is a list of clients that have been authorized by your account. (See [Plex Login](https://github.com/chadwpalm/HuePlex/wiki/User-Guide#plex-login) section above more more details on authorized accounts). 
+This is a list of clients that have been authorized by your account. (See [Plex Login](https://github.com/chadwpalm/HuePlex/wiki/User-Guide#plex-login) section above more more details on authorized accounts).
+
+Clients are displayed in the format: Name (Platform), Created: <When Created>
+
+Clients are sorted by most recently accessed to last recently accessed.
+
+#### User
+
+Selects the user that will control the Hue lighting on the client device. What you see in this list will depend on your situation:
+
+1. **Typical Plex User**: For the typical user there will be only one name (the person logged into HuePlex).
+2. **Plex Home**: If you have Plex Home set up, you will also see the managed users.
+3. **Plex Server Admin**: If you are the admin to a Plex Media Server you will also see the names of all the users that have access to that server. 
+
+> Currently, HuePlex can only access a Hue bridge that is on the same network. Sometime in the future HuePlex will be updated to include the use of bridges outside of the network. This will allow your Plex Server users outside of the network to be able to control their Hue lights.
+
+#### Media
+
