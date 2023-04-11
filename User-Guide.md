@@ -34,4 +34,4 @@ To create a new profile, click the card with a plus sign in the middle. A series
 
 #### Client
 
-This is a list of clients that have been authorized by your account. 
+This is a list of clients that have been authorized by your account. (See [Plex Login](https://github.com/chadwpalm/HuePlex/wiki/User-Guide#plex-login) section above more more details on authorized accounts). 
