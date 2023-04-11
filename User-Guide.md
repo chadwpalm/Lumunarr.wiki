@@ -30,4 +30,8 @@ The **Client** page is where client profiles are created and stored as visual ca
 
 ### Add New Profile
 
-To create a new profile, click the card with a plus sign in the middle.
+To create a new profile, click the card with a plus sign in the middle. A series of selections will appear which you will need to select in order to complete creating the profile. 
+
+#### Client
+
+This is a list of clients that have been authorized by your account. 
