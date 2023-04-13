@@ -131,3 +131,7 @@ Scrobble: Medium Brightness
 ```
 
 In this scenario, the starting of the trailer brings the lights to half level. Pausing it will temporarily bring up the lights until you resume it. There is no stop scene so the lights won't change between the trailer and the movie. Once the movie starts, the lights will dim down low. Pausing and resuming will bring them up high then low again respectively. Depending on your server settings the light will come back up to medium toward the end of the movie (either at a percentage of the movie watched or when the credits start rolling). Once the movie is over (or stop is pressed) the lights will resume normal illumination.
+
+## Server Settings
+
+The **Server** page currently has two sections. These are for server-related behaviors that are not related to media playback. Unlike client profiles which deal with Hue scenes, the server behaviors only us a single light source.
