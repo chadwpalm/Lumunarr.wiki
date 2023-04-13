@@ -86,7 +86,7 @@ Depending on how your Plex Media Server is set up, the point at which Plex marks
 * At final credits marker position
 * Earliest between selected threshold percentage and first credits marker
 
-> Plex introduced credits detection in PMS version 1.31.0
+> Plex introduced credits detection in PMS version 1.31.0. Video played threshold and video play completion behavior can be found in the Settings/Library section of the Plex Media server settings.
 
 Using credits detection can help create a fun theater experience. See below.
 
@@ -104,4 +104,30 @@ Which profile takes precedence? The backend script will run through the profiles
 
 ## Example Profile Setup
 
-One example of HuePlex usage 
+One example of HuePlex usage is to set it up for a "theater" experience. In this example, scene names will be based on brightness levels, but of course any Hue scenes can be used in a real-life scenario. Both profiles use the same client and user in this scenario.
+```
+**Profile 1**
+
+Client: <Client>
+User: <User>
+Media: Trailer/Preroll
+Play: Medium Brightness
+Stop: None
+Pause: High Brightness
+Resume: Medium Brightness
+Scrobble: None
+```
+```
+**Profile 2**
+
+Client: <Client>
+User: <User>
+Media: Movie
+Play: Low Brightness
+Stop: High Brightness
+Pause: High Brightness
+Resume: Low Brightness
+Scrobble: Medium Brightness
+```
+
+In this scenario, the starting of the trailer brings the lights to half level. Pausing it will temporarily bring up the lights until you resume it. There is no stop scene so the lights won't change between the trailer and the movie. Once the movie starts, the lights will dim down low. Pausing and resuming will bring them up high then low again respectively. Depending on your server settings the light will come back up to medium toward the end of the movie (either at a percentage of the movie watched or when the credits start rolling). Once the movie is over (or stop is pressed) the lights will resume normal illumination.
