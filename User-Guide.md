@@ -101,3 +101,7 @@ For example:
 > You create a profile for "My Roku" that uses _Any_ for the **User** and _Movies_ for **Media**, then create a second profile for "My Roku" that uses _Bob_ for the **User** and _Movies_ for **Media**. Since Bob would also fall under the _Any_ selection, both profiles will trigger if Bob is on "My Roku" and watching a movie.
 
 Which profile takes precedence? The backend script will run through the profiles in the order they are shown on the Client page (Left to right, top to bottom). The first profile will be triggered, but the second will then be triggered after, but because it is happening so quickly you will get indeterminate results as to which profile will prevail. This doesn't mean you can't use _Any_ or _All_, but you need to be careful if the other two of the three key elements are being used in another profile.
+
+## Example Profile Setup
+
+One example of HuePlex usage 
