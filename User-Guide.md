@@ -134,4 +134,8 @@ In this scenario, the starting of the trailer brings the lights to half level. P
 
 ## Server Settings
 
-The **Server** page currently has two sections. These are for server-related behaviors that are not related to media playback. Unlike client profiles which deal with Hue scenes, the server behaviors only us a single light source.
+The **Server** page currently has two sections. These are for server-related behaviors that are not related to media playback. Unlike client profiles which deal with Hue scenes, the server behaviors only use a single light source as they are meant for alerts.
+
+### Playback Started
+
+This is used for indicating when a user who has library access to the Plex server
