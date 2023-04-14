@@ -138,4 +138,16 @@ The **Server** page currently has two sections. These are for server-related beh
 
 ### Playback Started
 
-This is used for indicating when a user who has library access to the Plex server
+This is used for indicating when a user who has library access to the Plex server starts watching media. The current two options are to either turn on a light or to blink a light.
+
+* Light: Select the light you want to turn on or blink. If _None_ is selected then all other options will be grayed out and no lights will be affected.
+* Behavior: Choose whether the light will simply turn on or blink.
+  - Turn on: The light will turn on and stay on. If the light is already on it will change to the color and brightness parameters set below. HuePlex will not turn it off and will need to be done by external means.
+  - Blink: The light will blink a set number of intervals then return to the state it was in before blinking.
+* Intervals: Choose how many times the light will blink. This only appears if _Behavior_ is set to _Blink_.
+* Color: Choose a color from a pre-set list.
+* Brightness: Choose the brightness of the light when turned on or blinked.
+
+### Library New
+
+This section is used to indicate whenever a new media file has been added to the server. All light behaviors are the same as in the *Playback Started* section above.
