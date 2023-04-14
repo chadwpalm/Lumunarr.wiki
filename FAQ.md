@@ -1,4 +1,4 @@
-### Why did you use webhooks which require a Plex Pass?
+### Why were webhooks used which require a Plex Pass?
 
 Short answer, the only other way to continually monitor playback session status would be to poll the server at regular interval which would be more resource intensive and would require a more complex state machine to keep track.
 
