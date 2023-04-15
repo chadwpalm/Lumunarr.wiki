@@ -9,10 +9,3 @@ HuePlex is a connector application for controlling Philips Hue lighting using Pl
 * [FAQ](https://github.com/chadwpalm/HuePlex/wiki/FAQ)
 * [Feature Requests](https://github.com/chadwpalm/HuePlex/wiki/Feature-Requests)
 * Contributing (Coming soon)
-
-## Features
-
-* Easy to use web-based graphical interface that is also mobile friendly.
-* Multiple client profiles for deeper customization and multi-room use.
-* Can be run natively or in a Docker container.
-* Server alerts supported
