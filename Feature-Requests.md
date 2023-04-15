@@ -9,3 +9,4 @@ This is a list of feature requests and ideas that may be implemented in the futu
 * Hue Bridge remote access through Hue account
 * Add ability to adjust transition time between scene changes
 * UI alert to inform user of new updates and features
+* Dark mode
