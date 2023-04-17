@@ -136,11 +136,11 @@ In this scenario, the starting of the trailer brings the lights to half level. P
 
 The **Server** page currently has two sections. These are for server-related behaviors that are not related to media playback. Unlike client profiles which deal with Hue scenes, the server behaviors only use a single light source as they are meant for alerts.
 
+> Important: In order for server alerts to work, push notifications from the Plex server need to be turned on. Under your Plex server settings, in the **General** page, make sure Push Notifications is checked. This allows the Plex server to send out webhooks pertaining to playback and library status.
+
 ### Playback Started
 
 This is used for indicating when a user who has library access to the Plex server starts watching media. The current two options are to either turn on a light or to blink a light.
-
-> Important: In order for server alerts to work, push notifications from the Plex server need to be turned on. Under your Plex server settings, in the **General** page, make sure Push Notifications is checked. This allows the Plex server to send out webhooks pertaining to playback and library status.
 
 * Light: Select the light you want to turn on or blink. If _None_ is selected then all other options will be grayed out and no lights will be affected.
 * Behavior: Choose whether the light will simply turn on or blink.
