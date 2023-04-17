@@ -131,19 +131,3 @@ Here are some suggested solutions that might help you in this matter:
 * [Launchd](https://stackoverflow.com/a/25998406/339122) (Mac)
 * [node-windows](https://stackoverflow.com/a/15616912/339122) (Windows)
 * [PM2](https://stackoverflow.com/a/17005935/339122) (Node.js)
-
-## Setting Up Webhooks
-
-HuePlex is dependent on the use of webhooks coming from a Plex Media Server to function.
-
-> Currently, the use of webhooks requires a Plex Pass
-
-You must be a Plex Media Server admin to access the webhooks setting on the server. From you Plex settings under your account name, select the **Webhooks** menu item to open up the webhooks page. Click the **Add Webhook** button. You will be prompted to enter a URL. The format for the URL is as follows:
-
-    http://<ip_address>:<port>/webhook
-
-The IP address will be the address where HuePlex is running. The port number will depend on whether HuePlex is running natively or within a Docker container. If running natively, the default port will be 3939. If running in a Docker container, the port will be what was set as the _external_ port when the Docker container was initiated. Unless changed this will probably also be port 3939.
-
-It is also important that the URL has /webhook includes as that is the landing URL where webhooks are processed within HuePlex.
-
-Once changes are saved all webhooks will be sent to HuePlex and will start processing client profiles.
