@@ -8,4 +8,5 @@ HuePlex is a connector application for controlling Philips Hue lighting using Pl
 * [User Guide](https://github.com/chadwpalm/HuePlex/wiki/User-Guide)
 * [FAQ](https://github.com/chadwpalm/HuePlex/wiki/FAQ)
 * [Feature Requests](https://github.com/chadwpalm/HuePlex/wiki/Feature-Requests)
+* [Screenshots](https://github.com/chadwpalm/HuePlex/wiki/Screenshots)
 * Contributing (Coming soon)
