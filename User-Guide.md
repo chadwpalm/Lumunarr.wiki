@@ -164,6 +164,7 @@ The **Server** page currently has two sections. These are for server-related beh
 
 This is used for indicating when a user who has library access to the Plex server starts watching media. The current two options are to either turn on a light or to blink a light.
 
+* Room: Select the room which the lights in the **Lights** selection will be grouped.
 * Light: Select the light you want to turn on or blink. If _None_ is selected then all other options will be grayed out and no lights will be affected.
 * Behavior: Choose whether the light will simply turn on or blink.
   - Turn on: The light will turn on and stay on. If the light is already on it will change to the color and brightness parameters set below. HuePlex will not turn it off and will need to be done by external means.
