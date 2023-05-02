@@ -79,6 +79,10 @@ Selects the media library type that you wish to control Hue lighting with. The c
 
 Selecting the _All_ option will prompt you with a warning and ask for acknowledgment before proceeding (See Profile Design Tips below). Selecting _All_ will allow Hue control for all media types on that client.
 
+### Room
+
+Hue scenes are grouped together by Rooms. This selects the room for the scenes that will appear in the trigger selections below.
+
 ### Triggers
 
 The remaining selections assign which Hue scenes are triggered by the Plex client's actions.
