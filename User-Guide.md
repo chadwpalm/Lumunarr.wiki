@@ -52,7 +52,7 @@ To create a new profile, click the card with a plus sign in the middle. A series
 
 This is a list of clients that have been authorized by your account. (See [Plex Login](https://github.com/chadwpalm/HuePlex/wiki/User-Guide#plex-login) section above more more details on authorized accounts).
 
-Clients are displayed in the format: Name (Platform), Created: <When Created>
+Clients are displayed in the format: Name (Platform) - Product, Version (Device), Created: <When Created>
 
 Clients are sorted by most recently accessed to last recently accessed.
 
