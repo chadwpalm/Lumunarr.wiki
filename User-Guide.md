@@ -18,7 +18,14 @@ It is also important that the URL has /webhook includes as that is the landing U
 
 Once changes are saved all webhooks will be sent to HuePlex and will start processing client profiles.
 
-## FIrst Time Start-Up
+> **Troubleshooting**
+>
+> If webhooks are set up but still not working for you, users have pointed out two settings in the Plex Media Server that have allowed them to work.
+>
+> 1. In Settings/Network (Show Advanced must be active) make sure Webhooks is checked. This allows webhooks to go to external services.
+> 2. In Settings/General try checking Push Notifications. One user noted that this needed to be checked in order for their webhooks to work.
+
+## First Time Start-Up
 
 ### Plex Login
 
