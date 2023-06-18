@@ -21,3 +21,11 @@ The obvious drawback is that a Plex Pass is required to use webhooks and thus to
 This idea was debated for a while during the creation of the application. In the end it was decided that the primary application for HuePlex is to create a full theater experience and that the most common use case will be to control a full set of lights (or scenes) in the entertainment area.
 
 Single-light options would require additional settings for brightness, color, etc. where a scene can be created, even for a single light, and have all of those settings stored within the scene. Ease of use was the deciding factor.
+
+
+***
+
+
+### Why am I getting strange delays between my button actions?
+
+See [Webhooks to Nowhere](https://github.com/chadwpalm/HuePlex/wiki/User-Guide#webhooks-to-nowhere) in the webhook section of the user guide.
