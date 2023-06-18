@@ -14,16 +14,20 @@ You must be a Plex Media Server admin to access the webhooks setting on the serv
 
 The IP address will be the address where HuePlex is running. The port number will depend on whether HuePlex is running natively or within a Docker container. If running natively, the default port will be 3939. If running in a Docker container, the port will be what was set as the _external_ port when the Docker container was initiated. Unless changed this will probably also be port 3939.
 
-It is also important that the URL has /webhook includes as that is the landing URL where webhooks are processed within HuePlex.
+It is also important that the URL has /webhook included as that is the landing URL where webhooks are processed within HuePlex.
 
 Once changes are saved all webhooks will be sent to HuePlex and will start processing client profiles.
 
-> **Troubleshooting**
->
-> If webhooks are set up but still not working for you, users have pointed out two settings in the Plex Media Server that have allowed them to work.
->
-> 1. In Settings/Network (Show Advanced must be active) make sure Webhooks is checked. This allows webhooks to go to external services.
-> 2. In Settings/General try checking Push Notifications. One user noted that this needed to be checked in order for their webhooks to work.
+### Troubleshooting
+
+If webhooks are set up but still not working for you, users have pointed out two settings in the Plex Media Server that have allowed them to work.
+
+ 1. In Settings/Network (Show Advanced must be active) make sure Webhooks is checked. This allows webhooks to go to external services.
+ 2. In Settings/General try checking Push Notifications. One user noted that this needed to be checked in order for their webhooks to work.
+
+### Webhooks to Nowhere
+
+Plex webhooks are synchronous in nature and will pause all future webhooks with a timeout period if you have set a webhook URL in your Plex settings that doesn't go to a valid URL, which is a URL that elicits a response. If you are seeing odd delays between your client's actions, this is most likely the reason why and you should remove any unused webhook URLs.
 
 ## First Time Start-Up
 
