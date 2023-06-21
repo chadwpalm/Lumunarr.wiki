@@ -98,7 +98,7 @@ Hue scenes are grouped together by Rooms. This selects the room for the scenes t
 
 ### Triggers
 
-The remaining selections assign which Hue scenes are triggered by the Plex client's actions.
+The remaining selections assign which Hue scenes are triggered by the Plex client's actions. As of version 1.2 you can also set the scene to off.
 
 * Play
 * Pause
@@ -122,6 +122,25 @@ Depending on how your Plex Media Server is set up, the point at which Plex marks
 > Plex introduced credits detection in PMS version 1.31.0. Video played threshold and video play completion behavior can be found in the Settings/Library section of the Plex Media server settings.
 
 Using credits detection can help create a fun theater experience. See below.
+
+### Scrobble Delay
+
+Plex tends to send out the scrobble webhook a second or two before the credits start (if scrobble is set to credits detection in the Plex Media Server settings). This could potentially spoil a cliff-hanger ending of a TV show, for example. This settings adds an additional delay up to 5 seconds (5000 ms).
+
+### Scene Transition Time
+
+This setting sets a transition time for when the scenes change. Hue's default transition time is 0.4 seconds, but this setting will let you change that to anything between 0 and 10 seconds. **Local** sets the transition time for that client profile while **Global** uses the time set in the Settings page.
+
+### Schedule
+
+A schedule window can be set as to when HuePlex will trigger the lights. It may be undesirable to use your lights in the day time. There are four options for setting a schedule:
+
+1. None: There will be no schedule and the scenes will trigger at all times (unless the profile is off, see note below).
+2. Global: The schedule for the profile will be based on what is set in the Settings page.
+3. Local: The schedule will be based on the times set locally in that profile. An additional set of parameters will appear when this option is set.
+4. Sunset/Sunrise: The schedule will be based on the sunset and sunrise times based on the location set in the Settings page. It is important that the location is set there in order for this option to work.
+
+> Note: The toggle switch on the profile card takes precedence over the schedule. If the profile switch is off it will always be off and override the schedule.
 
 ### Profile Design Tips
 
