@@ -184,7 +184,7 @@ Scrobble: Medium Brightness
 
 In this scenario, the starting of the trailer brings the lights to half level. Pausing it will temporarily bring up the lights until you resume it. There is no stop scene so the lights won't change between the trailer and the movie. Once the movie starts, the lights will dim down low. Pausing and resuming will bring them up high then low again respectively. Depending on your server settings the light will come back up to medium toward the end of the movie (either at a percentage of the movie watched or when the credits start rolling). Once the movie is over (or stop is pressed) the lights will resume normal illumination.
 
-## Server Settings
+## Server Page
 
 The **Server** page currently has two sections. These are for server-related behaviors that are not related to media playback. Unlike client profiles which deal with Hue scenes, the server behaviors only use a single light source as they are meant for alerts.
 
@@ -206,3 +206,27 @@ This is used for indicating when a user who has library access to the Plex serve
 ### Library New
 
 This section is used to indicate whenever a new media file has been added to the server. All light behaviors are the same as in the *Playback Started* section above.
+
+## Settings Page
+
+The settings page houses the Global Settings and the Geographical Location setting.
+
+### Global Settings
+
+These are the settings that will be used if the settings within the client profiles are set to **Global**.
+
+#### Scene Transition Time
+
+This global setting sets a transition time for when the scenes change. Hue's default transition time is 0.4 seconds, but this setting will let you change that to anything between 0 and 10 seconds.
+
+#### Schedule
+
+A global schedule window can be set as to when HuePlex will trigger the lights.
+
+### Geographical Location
+
+The sunset/sunrise option grabs the sunset and sunrise times from an external source and is based on geographical location. You must set the latitude and longitude here so that the external source knows where you are located and can grab the appropriate times for that day.
+
+Use the link on the page for LatLong.net to obtain the coordinates for your location. Simply cut and paste the latitude and longitude into the appropriate boxes. Be aware that numbers will be negative in the Southern and Western hemispheres. This is completely fine. The numbers also need to stay in their floating point values obtained from LatLong.net. Degrees, minutes, add seconds will not work.
+
+For example, San Francisco will be somewhere around "37.762488" latitude and "-122.455947" longitude.
