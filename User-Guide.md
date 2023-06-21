@@ -27,7 +27,7 @@ If webhooks are set up but still not working for you, users have pointed out two
 
 ### Webhooks to Nowhere
 
-Plex webhooks are synchronous in nature and will pause all future webhooks with a timeout period if you have set a webhook URL in your Plex settings that doesn't go to a valid URL, which is a URL that elicits a response. If you are seeing odd delays between your client's actions, this is most likely the reason why and you should remove any unused webhook URLs.
+Plex webhooks are synchronous in nature and will pause all future webhooks with a timeout period if you have set a webhook URL in your Plex settings that does not go to a valid URL, which is a URL that elicits a response. If you are seeing odd delays between your client's actions, this is most likely the reason why and you should remove any unused webhook URLs.
 
 ## First Time Start-Up
 
