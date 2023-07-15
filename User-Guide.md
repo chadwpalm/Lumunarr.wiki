@@ -1,3 +1,5 @@
+<img src="https://static.vecteezy.com/system/resources/previews/009/663/747/original/warning-icon-transparent-free-png.png" width=48px align="center"> HuePlex does not support 1st Generation Hue Bridges
+
 ## Installation
 
 If you haven't installed HuePlex yet, head over to the [installation](https://github.com/chadwpalm/HuePlex/wiki/Installation) page.
