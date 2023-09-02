@@ -23,11 +23,11 @@ The **latest** tag will always be the latest stable release. You can also run im
 ```
 docker run -d \
   --name=hueplex \
+  --network host
   -e PUID=1000 \
   -e PGID=1000 \
   -e TZ=America/Los_Angeles \
   -v /path/to/config:/config \
-  -p 3939:3939 \
   --restart unless-stopped \
   chadwpalm/hueplex:latest
 ```
