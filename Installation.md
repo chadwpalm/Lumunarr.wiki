@@ -12,6 +12,8 @@ Docker images for HuePlex can be found at: [chadwpalm/HuePlex](https://hub.docke
 |--|--|
 |latest|The latest stable release|
 |#.#.#.#|Stable releases by version number|
+|latest-arm|The latest stable release for ARM v7 (Raspberry Pi)|
+|#.#.#.#-arm|Stable releases by version number for ARM v7 (Raspberry Pi)|
 |develop|The latest development release|
 |develop-#.#.#.#|Development release by version number|
 
