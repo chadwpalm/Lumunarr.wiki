@@ -6,7 +6,7 @@ The tl;dr answer (for the techies) comes down to likening it to a GPIO input pin
 
 The second way to read a change in an input pin would be to use an interrupt along with an interrupt service routine. The software would sit idle waiting for in interrupt to happen (which would be when the state of the input changes) and use up less compute cycles while eliminating wasted ones.
 
-A real-world analogy would be either to periodically checking if you have mail in your mailbox, or set up a buzzer next to it and have the mailman press it when your mail has arrived. You aren't wasting energy and time continually checking it.
+A real-world analogy would be either to periodically check if you have mail in your mailbox, or set up a buzzer next to it and have the mailman press it when your mail has arrived. You aren't wasting energy and time continually checking it.
 
 For HuePlex, webhooks would be analogous to interrupts. The backend web server is waiting for webhooks to come in and then it parses the data and takes the proper actions to the lighting system. Since HuePlex is meant to be run 24/7, the choice was made not to have a continuous polling of the Plex server.
 
