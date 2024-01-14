@@ -1,12 +1,12 @@
-<img src="https://static.vecteezy.com/system/resources/previews/009/663/747/original/warning-icon-transparent-free-png.png" width=48px align="center"> HuePlex does not support 1st Generation Hue Bridges
+<img src="https://static.vecteezy.com/system/resources/previews/009/663/747/original/warning-icon-transparent-free-png.png" width=48px align="center"> Lumunarr does not support 1st Generation Hue Bridges
 
 ## Installation
 
-If you haven't installed HuePlex yet, head over to the [installation](https://github.com/chadwpalm/HuePlex/wiki/Installation) page.
+If you haven't installed Lumunarr yet, head over to the [installation](https://github.com/chadwpalm/Lumunarr/wiki/Installation) page.
 
 ## Setting Up Webhooks
 
-HuePlex is dependent on the use of webhooks coming from a Plex Media Server to function.
+Lumunarr is dependent on the use of webhooks coming from a Plex Media Server to function.
 
 > Currently, the use of webhooks requires a Plex Pass
 
@@ -14,11 +14,11 @@ You must be a Plex Media Server admin to access the webhooks setting on the serv
 
     http://<ip_address>:<port>/webhook
 
-The IP address will be the address where HuePlex is running. The port number will depend on whether HuePlex is running natively or within a Docker container. If running natively, the default port will be 3939. If running in a Docker container, the port will be what was set as the _external_ port when the Docker container was initiated. Unless changed this will probably also be port 3939.
+The IP address will be the address where Lumunarr is running. The port number will depend on whether Lumunarr is running natively or within a Docker container. If running natively, the default port will be 3939. If running in a Docker container, the port will be what was set as the _external_ port when the Docker container was initiated. Unless changed this will probably also be port 3939.
 
-It is also important that the URL has /webhook included as that is the landing URL where webhooks are processed within HuePlex.
+It is also important that the URL has /webhook included as that is the landing URL where webhooks are processed within Lumunarr.
 
-Once changes are saved all webhooks will be sent to HuePlex and will start processing client profiles.
+Once changes are saved all webhooks will be sent to Lumunarr and will start processing client profiles.
 
 ### Troubleshooting
 
@@ -37,7 +37,7 @@ Plex webhooks are synchronous in nature and will pause all future webhooks with 
 
 When the application starts up for the first time a new settings file will be created and you will be prompted to sign in with your Plex account.
 
-> All Plex-related information within HuePlex is driven by the information contained in the Plex account you log in with. This means that HuePlex will only be able to access Plex clients that have been authorized to your account. These will be clients that you have used your account to log into. Simply put, if you want to control a particular client, you will need to be logged into that client with the same account that you are logged into HuePlex with.
+> All Plex-related information within Lumunarr is driven by the information contained in the Plex account you log in with. This means that Lumunarr will only be able to access Plex clients that have been authorized to your account. These will be clients that you have used your account to log into. Simply put, if you want to control a particular client, you will need to be logged into that client with the same account that you are logged into Lumunarr with.
 
 ### Hue Bridge Setup
 
@@ -45,13 +45,13 @@ After logging in to your Plex account, you will be directed to setup your Hue br
 
 You can initiate a search for bridges by pressing the **Search** button. You will then be presented with a list of bridges that were found on your network (or no bridges found if it can't find any).
 
-> It is recommended that you assign your Hue bridge with a static IP address in your network router. This will prevent HuePlex from failing to work if your bridge's IP address changes. If it does change, you will need to remove and re-add the bridge from the **Bridge** page. The application's ability to detect a change in your bridge's IP address and adjust it in the config file will be added in a future release.
+> It is recommended that you assign your Hue bridge with a static IP address in your network router. This will prevent Lumunarr from failing to work if your bridge's IP address changes. If it does change, you will need to remove and re-add the bridge from the **Bridge** page. The application's ability to detect a change in your bridge's IP address and adjust it in the config file will be added in a future release.
 
-Select which bridge you wish to attach to HuePlex.
+Select which bridge you wish to attach to Lumunarr.
 
 > If you are unsure which bridge to choose, the bridge ID should be located on the underside of the bridge.
 
-Once the bridge is selected you will be prompted to link the bridge via the bridge's link button. After clicking the **Press Me** button on the screen you will have 10 seconds to press the link button on the Hue bridge. If you see **HuePlex is linked to Hue Bridge** that means you have successfully linked the bridge. If at any time you wish to unlink the bridge, go back to the **Bridge** page and click **Remove Bridge**.
+Once the bridge is selected you will be prompted to link the bridge via the bridge's link button. After clicking the **Press Me** button on the screen you will have 10 seconds to press the link button on the Hue bridge. If you see **Lumunarr is linked to Hue Bridge** that means you have successfully linked the bridge. If at any time you wish to unlink the bridge, go back to the **Bridge** page and click **Remove Bridge**.
 
 ## Creating a Client Profile
 
@@ -63,7 +63,7 @@ To create a new profile, click the card with a plus sign in the middle. A series
 
 ### Client
 
-This is a list of clients that have been authorized by your account. (See [Plex Login](https://github.com/chadwpalm/HuePlex/wiki/User-Guide#plex-login) section above more more details on authorized accounts).
+This is a list of clients that have been authorized by your account. (See [Plex Login](https://github.com/chadwpalm/Lumunarr/wiki/User-Guide#plex-login) section above more more details on authorized accounts).
 
 Clients are displayed in the format: Name (Platform) - Product, Version (Device), Created: (When Created)
 
@@ -79,7 +79,7 @@ Selects the user that will control the Hue lighting on the client device. What y
 2. **Plex Home**: If you have Plex Home set up, you will also see the managed users.
 3. **Plex Server Admin**: If you are the admin to a Plex Media Server you will also see the names of all the users that have access to that server. 
 
-> Currently, HuePlex can only access a Hue bridge that is on the same network. Sometime in the future HuePlex will be updated to include the use of bridges outside of the network. This will allow your Plex Server users outside of the network to be able to control their own Hue lights.
+> Currently, Lumunarr can only access a Hue bridge that is on the same network. Sometime in the future Lumunarr will be updated to include the use of bridges outside of the network. This will allow your Plex Server users outside of the network to be able to control their own Hue lights.
 
 Selecting the _Any_ option will prompt you with a warning and ask for acknowledgment before proceeding (See Profile Design Tips below). Selecting _Any_ will allow Hue control from any user account on that client.
 
@@ -110,7 +110,7 @@ The remaining selections assign which Hue scenes are triggered by the Plex clien
 
 What is Scrobble?
 
-HuePlex takes advantage of the webhook generated by the [Plex Scrobbler](https://blog.trakt.tv/plex-scrobbler-52db9b016ead). In the media world, a scrobbler is used to send information about what you’re watching, rating, and collecting from Plex to an external source (like Trakt). Since HuePlex does not need this information, it only utilizes the trigger portion of the Plex Scrobbler.
+Lumunarr takes advantage of the webhook generated by the [Plex Scrobbler](https://blog.trakt.tv/plex-scrobbler-52db9b016ead). In the media world, a scrobbler is used to send information about what you’re watching, rating, and collecting from Plex to an external source (like Trakt). Since Lumunarr does not need this information, it only utilizes the trigger portion of the Plex Scrobbler.
 
 **The scrobbler webhook is triggered at the point where Plex considers the video marked as played**.
 
@@ -135,7 +135,7 @@ This setting sets a transition time for when the scenes change. Hue's default tr
 
 ### Schedule
 
-A schedule window can be set as to when HuePlex will trigger the lights. It may be undesirable to use your lights in the day time. There are four options for setting a schedule:
+A schedule window can be set as to when Lumunarr will trigger the lights. It may be undesirable to use your lights in the day time. There are four options for setting a schedule:
 
 1. None: There will be no schedule and the scenes will trigger at all times (unless the profile is off, see note below).
 2. Global: The schedule for the profile will be based on what is set in the Settings page.
@@ -158,7 +158,7 @@ Which profile takes precedence? The backend script will run through the profiles
 
 ## Example Profile Setup
 
-One example of HuePlex usage is to set it up for a "theater" experience. In this example, scene names will be based on brightness levels, but of course any Hue scenes can be used in a real-life scenario. Both profiles use the same client and user in this scenario.
+One example of Lumunarr usage is to set it up for a "theater" experience. In this example, scene names will be based on brightness levels, but of course any Hue scenes can be used in a real-life scenario. Both profiles use the same client and user in this scenario.
 ```
 **Profile 1**
 
@@ -223,7 +223,7 @@ This global setting sets a transition time for when the scenes change. Hue's def
 
 #### Schedule
 
-A global schedule window can be set as to when HuePlex will trigger the lights.
+A global schedule window can be set as to when Lumunarr will trigger the lights.
 
 ### Geographical Location
 
