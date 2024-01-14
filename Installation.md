@@ -125,7 +125,7 @@ Lumunarr stores its settings file in the /config of your system. This may cause 
 
 ### Run as Background Process
 
-Running Lumunarr using the instructions above will start up the application, but the terminal window it is ran from will need to stay open. You can run HuePlex as a background process, but this document will not go into details on how to set it up to do that.
+Running Lumunarr using the instructions above will start up the application, but the terminal window it is ran from will need to stay open. You can run Lumunarr as a background process, but this document will not go into details on how to set it up to do that.
 
 Here are some suggested solutions that might help you in this matter:
 
