@@ -8,9 +8,9 @@ The second way to read a change in an input pin would be to use an interrupt alo
 
 A real-world analogy would be either to periodically check if you have mail in your mailbox, or set up a buzzer next to it and have the mailman press it when your mail has arrived. You aren't wasting energy and time continually checking it.
 
-For HuePlex, webhooks would be analogous to interrupts. The backend web server is waiting for webhooks to come in and then it parses the data and takes the proper actions to the lighting system. Since HuePlex is meant to be run 24/7, the choice was made not to have a continuous polling of the Plex server.
+For Lumunarr, webhooks would be analogous to interrupts. The backend web server is waiting for webhooks to come in and then it parses the data and takes the proper actions to the lighting system. Since Lumunarr is meant to be run 24/7, the choice was made not to have a continuous polling of the Plex server.
 
-The obvious drawback is that a Plex Pass is required to use webhooks and thus to use HuePlex. If there is enough demand, perhaps a polling option can be created with adjustable polling intervals to balance delay vs. compute cycles and network traffic.
+The obvious drawback is that a Plex Pass is required to use webhooks and thus to use Lumunarr. If there is enough demand, perhaps a polling option can be created with adjustable polling intervals to balance delay vs. compute cycles and network traffic.
 
 
 ***
@@ -18,7 +18,7 @@ The obvious drawback is that a Plex Pass is required to use webhooks and thus to
 
 ### Why are Hue Scenes only used for client profiles and not individual lights?
 
-This idea was debated for a while during the creation of the application. In the end it was decided that the primary application for HuePlex is to create a full theater experience and that the most common use case will be to control a full set of lights (or scenes) in the entertainment area.
+This idea was debated for a while during the creation of the application. In the end it was decided that the primary application for Lumunarr is to create a full theater experience and that the most common use case will be to control a full set of lights (or scenes) in the entertainment area.
 
 Single-light options would require additional settings for brightness, color, etc. where a scene can be created, even for a single light, and have all of those settings stored within the scene. Ease of use was the deciding factor.
 
@@ -28,4 +28,4 @@ Single-light options would require additional settings for brightness, color, et
 
 ### Why am I getting strange delays between my button actions?
 
-See [Webhooks to Nowhere](https://github.com/chadwpalm/HuePlex/wiki/User-Guide#webhooks-to-nowhere) in the webhook section of the user guide.
+See [Webhooks to Nowhere](https://github.com/chadwpalm/Lumunarr/wiki/User-Guide#webhooks-to-nowhere) in the webhook section of the user guide.
