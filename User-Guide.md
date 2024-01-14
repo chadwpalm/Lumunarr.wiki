@@ -33,6 +33,8 @@ Plex webhooks are synchronous in nature and will pause all future webhooks with 
 
 ## First Time Start-Up
 
+### User Interface
+
 To view the Lumunarr user interface, navigate to http://<ip_address_of_server>:3939
 
 > The port may be different if you are using Docker and have reassigned it either in the "Docker run" command or in the Docker Compose file.
