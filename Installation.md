@@ -1,10 +1,10 @@
-HuePlex comes pre-built as a Docker image and is the preferred way to run the application, but there are also instructions included if you wish to download the source and run it natively on your device.
+Lumunarr comes pre-built as a Docker image and is the preferred way to run the application, but there are also instructions included if you wish to download the source and run it natively on your device.
 
 ## Docker
 
 ### Location
 
-Docker images for HuePlex can be found at: [chadwpalm/HuePlex](https://hub.docker.com/repository/docker/chadwpalm/hueplex)
+Docker images for Lumunarr can be found at: [chadwpalm/Lumunarr](https://hub.docker.com/repository/docker/chadwpalm/lumunarr)
 
 ### Tags
 
@@ -24,14 +24,14 @@ The **latest** tag will always be the latest stable release. You can also run im
 #### docker cli
 ```
 docker run -d \
-  --name=hueplex \
+  --name=lumunarr \
   --network host
   -e PUID=1000 \
   -e PGID=1000 \
   -e TZ=America/Los_Angeles \
   -v /path/to/config:/config \
   --restart unless-stopped \
-  chadwpalm/hueplex:latest
+  chadwpalm/lumunarr:latest
 ```
 |Param|Description|
 |----|---|
@@ -47,9 +47,9 @@ Note: Even though the config file is typically not accessed by any other softwar
 
 #### docker compose
 ```
-  hueplex:
-    image: chadwpalm/hueplex:develop
-    container_name: hueplex
+  lumunarr:
+    image: chadwpalm/lumunarr:develop
+    container_name: lumunarr
     environment:
       - PUID=1000
       - PGID=1000
@@ -64,54 +64,54 @@ Note: Even though the config file is typically not accessed by any other softwar
 
 ## Native
 
-To run HuePlex natively, you will need to install [Node JS](https://nodejs.org/) on to your machine. Node 18.15.0 LTS is the version this application was created to be run on, but it is possible that older versions could still work.
+To run Lumunarr natively, you will need to install [Node JS](https://nodejs.org/) on to your machine. Node 18.15.0 LTS is the version this application was created to be run on, but it is possible that older versions could still work.
 
-Even though HuePlex was meant to be ran through a Docker container, it can still be ran natively on Windows, Linux, and MacOS.
+Even though Lumunarr was meant to be ran through a Docker container, it can still be ran natively on Windows, Linux, and MacOS.
 
 ### Windows
 
-To install HuePlex on Windows you will need to clone the GitHub repository to your local machine. This can either be done by installing [Git for Windows](https://gitforwindows.org/) and cloning through the command line, or by downloading the latest commit from either the [main](https://github.com/chadwpalm/HuePlex/archive/refs/heads/main.zip) or [develop](https://github.com/chadwpalm/HuePlex/archive/refs/heads/develop.zip) branch. You may also choose a method of your choice for obtaining the source code (i.e. [GitHub Desktop](https://desktop.github.com/)).
+To install Lumunarr on Windows you will need to clone the GitHub repository to your local machine. This can either be done by installing [Git for Windows](https://gitforwindows.org/) and cloning through the command line, or by downloading the latest commit from either the [main](https://github.com/chadwpalm/Lumunarr/archive/refs/heads/main.zip) or [develop](https://github.com/chadwpalm/Lumunarr/archive/refs/heads/develop.zip) branch. You may also choose a method of your choice for obtaining the source code (i.e. [GitHub Desktop](https://desktop.github.com/)).
 
-If you wish to install git and clone from the command line, navigate to the parent directory of where you want to install HuePlex and enter into the terminal:
+If you wish to install git and clone from the command line, navigate to the parent directory of where you want to install Lumunarr and enter into the terminal:
 
 Mainline Branch:
 
-    git clone https://github.com/chadwpalm/HuePlex.git -b main
+    git clone https://github.com/chadwpalm/Lumunarr.git -b main
 
 Development Branch:
 
-    git clone https://github.com/chadwpalm/HuePlex.git -b develop
+    git clone https://github.com/chadwpalm/Lumunarr.git -b develop
 
-Once you have cloned or unzipped HuePlex into the HuePlex directory, you will need to install the necessary node modules for both the frontend and the backend of the application. Then you will need to build the frontend into a single static page which will be served by the backend Node server.
+Once you have cloned or unzipped Lumunarr into the Lumunarr directory, you will need to install the necessary node modules for both the frontend and the backend of the application. Then you will need to build the frontend into a single static page which will be served by the backend Node server.
 
 ```
-C:\> cd HuePlex
-C:\HuePlex> cd frontend
-C:\HuePlex\frontend> npm install
-C:\HuePlex\frontend> npm run build
-C:\HuePlex\frontend> cd ..
-C:\HuePlex\> npm install
-C:\HuePlex\> npm start
+C:\> cd Lumunarr
+C:\Lumunarr> cd frontend
+C:\Lumunarr\frontend> npm install
+C:\Lumunarr\frontend> npm run build
+C:\Lumunarr\frontend> cd ..
+C:\Lumunarr\> npm install
+C:\Lumunarr\> npm start
 ```
 
 ### Linux
 
-To install HuePlex on Linux you will need to clone the GitHub repository to your local machine. This can either be done by installing Git through your Linux distro's package manager and cloning through the command line, or by downloading the latest commit from either the [main](https://github.com/chadwpalm/HuePlex/archive/refs/heads/main.zip) or [develop](https://github.com/chadwpalm/HuePlex/archive/refs/heads/develop.zip) branch.
+To install Lumunarr on Linux you will need to clone the GitHub repository to your local machine. This can either be done by installing Git through your Linux distro's package manager and cloning through the command line, or by downloading the latest commit from either the [main](https://github.com/chadwpalm/Lumunarr/archive/refs/heads/main.zip) or [develop](https://github.com/chadwpalm/Lumunarr/archive/refs/heads/develop.zip) branch.
 
-If you wish to install git and clone from the command line, navigate to the parent directory of where you want to install HuePlex and enter into the terminal:
+If you wish to install git and clone from the command line, navigate to the parent directory of where you want to install Lumunarr and enter into the terminal:
 
 Mainline Branch:
 
-    git clone https://github.com/chadwpalm/HuePlex.git -b main
+    git clone https://github.com/chadwpalm/Lumunarr.git -b main
 
 Development Branch:
 
-    git clone https://github.com/chadwpalm/HuePlex.git -b develop
+    git clone https://github.com/chadwpalm/Lumunarr.git -b develop
 
-Once you have cloned or unzipped HuePlex into the HuePlex directory, you will need to install the necessary node modules for both the frontend and the backend of the application. Then you will need to build the frontend into a single static page which will be served by the backend Node server.
+Once you have cloned or unzipped Lumunarr into the Lumunarr directory, you will need to install the necessary node modules for both the frontend and the backend of the application. Then you will need to build the frontend into a single static page which will be served by the backend Node server.
 
 ```
-$ cd HuePlex
+$ cd Lumunarr
 $ cd frontend
 $ npm install
 $ npm run build
@@ -121,11 +121,11 @@ $ mkdir /config
 $ npm start
 ```
 
-HuePlex stores its settings file in the /config of your system. This may cause permission issues when starting up the application for the first time. HuePlex will first attempt to create the /config directory and then create the settings initial file in that directory. The application may not be able to create the folder if it is ran by a non-root account. You may need to create the directory manually first before starting the application for the first time. HuePlex will take in PUID and PGID environment variables on start up and set the settings file to those IDs. If you don't supply IDs, HuePlex will set the settings file to the same account IDs that the application is ran from.
+Lumunarr stores its settings file in the /config of your system. This may cause permission issues when starting up the application for the first time. Lumunarr will first attempt to create the /config directory and then create the settings initial file in that directory. The application may not be able to create the folder if it is ran by a non-root account. You may need to create the directory manually first before starting the application for the first time. Lumunarr will take in PUID and PGID environment variables on start up and set the settings file to those IDs. If you don't supply IDs, Lumunarr will set the settings file to the same account IDs that the application is ran from.
 
 ### Run as Background Process
 
-Running HuePlex using the instructions above will start up the application, but the terminal window it is ran from will need to stay open. You can run HuePlex as a background process, but this document will not go into details on how to set it up to do that.
+Running Lumunarr using the instructions above will start up the application, but the terminal window it is ran from will need to stay open. You can run HuePlex as a background process, but this document will not go into details on how to set it up to do that.
 
 Here are some suggested solutions that might help you in this matter:
 
