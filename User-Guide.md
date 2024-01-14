@@ -75,7 +75,7 @@ Client profiles can be disabled by turning off the switch at the lower left corn
 
 Selects the user that will control the Hue lighting on the client device. What you see in this list will depend on your situation:
 
-1. **Typical Plex User**: For the typical user there will be only one name (the person logged into HuePlex).
+1. **Typical Plex User**: For the typical user there will be only one name (the person logged into Lumunarr).
 2. **Plex Home**: If you have Plex Home set up, you will also see the managed users.
 3. **Plex Server Admin**: If you are the admin to a Plex Media Server you will also see the names of all the users that have access to that server. 
 
@@ -199,7 +199,7 @@ This is used for indicating when a user who has library access to the Plex serve
 * Room: Select the room which the lights in the **Lights** selection will be grouped.
 * Light: Select the light you want to turn on or blink. If _None_ is selected then all other options will be grayed out and no lights will be affected.
 * Behavior: Choose whether the light will simply turn on or blink.
-  - Turn on: The light will turn on and stay on. If the light is already on it will change to the color and brightness parameters set below. HuePlex will not turn it off and will need to be done by external means.
+  - Turn on: The light will turn on and stay on. If the light is already on it will change to the color and brightness parameters set below. Lumunarr will not turn it off and will need to be done by external means.
   - Blink: The light will blink a set number of intervals then return to the state it was in before blinking.
 * Intervals: Choose how many times the light will blink. This only appears if _Behavior_ is set to _Blink_.
 * Color: Choose a color from a pre-set list.
