@@ -10,5 +10,3 @@ Lumunarr is a connector application for controlling Philips Hue lighting using P
 * [User Guide](https://github.com/chadwpalm/Lumunarr/wiki/User-Guide)
 * [FAQ](https://github.com/chadwpalm/Lumunarr/wiki/FAQ)
 * [Feature Requests](https://github.com/chadwpalm/Lumunarr/wiki/Feature-Requests)
-* [Screenshots](https://github.com/chadwpalm/Lumunarr/wiki/Screenshots)
-* Contributing (Coming soon)
