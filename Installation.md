@@ -54,13 +54,15 @@ Note: Even though the config file is typically not accessed by any other softwar
       - PUID=1000
       - PGID=1000
       - TZ=America/Los_Angeles
-    ports:
-      - 3939:3939
+    network_mode: "host"
     volumes:
       - /path/to/config:/config
     restart: unless-stopped
 ```
 
+Using `--network host` (CLI) or `network_mode: "host"` (Docker Compose) forces the Docker container to use the host's network configuration which includes the host's IP address, Netmask, Gateway, etc. This will allow the Hue Bridge discovery to be able to use mDNS for its search. Otherwise Lumunarr will use Hue Discovery and grab the bridge IP address from the Hue Cloud.
+
+If you want to use a different port to access Lumunarr you will not be able to use host mode with the Docker container. Consult with Docker's documentation on how to re-route ports.
 
 ## Native
 
