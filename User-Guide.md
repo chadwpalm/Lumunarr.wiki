@@ -137,7 +137,11 @@ Plex tends to send out the scrobble webhook a second or two before the credits s
 
 ### Scene Transition Time
 
-This setting sets a transition time for when the scenes change. Hue's default transition time is 0.4 seconds, but this setting will let you change that to anything between 0 and 10 seconds. **Local** sets the transition time for that client profile while **Global** uses the time set in the Settings page.
+This setting controls the transition duration between scenes, allowing you to choose a time between 0.2 and 10 seconds. This will override any transition time set for the scene on the Hue bridge. Alternatively, selecting 'Default' preserves the existing transition time set on the bridge, such as one configured through another app. If no transition time is specified on the bridge for the scene, Hue's default of 0.4 seconds will apply.
+
+**Local** sets the transition time for that client profile while **Global** uses the time set in the Settings page.
+
+
 
 ### Schedule
 
@@ -225,7 +229,7 @@ These are the settings that will be used if the settings within the client profi
 
 #### Scene Transition Time
 
-This global setting sets a transition time for when the scenes change. Hue's default transition time is 0.4 seconds, but this setting will let you change that to anything between 0 and 10 seconds.
+This setting controls the transition duration between scenes, allowing you to choose a time between 0.2 and 10 seconds. This will override any transition time set for the scene on the Hue bridge. Alternatively, selecting 'Default' preserves the existing transition time set on the bridge, such as one configured through another app. If no transition time is specified on the bridge for the scene, Hue's default of 0.4 seconds will apply.
 
 #### Schedule
 
