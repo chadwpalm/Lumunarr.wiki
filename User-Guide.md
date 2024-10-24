@@ -150,7 +150,7 @@ A schedule window can be set as to when Lumunarr will trigger the lights. It may
 1. None: There will be no schedule and the scenes will trigger at all times (unless the profile is off, see note below).
 2. Global: The schedule for the profile will be based on what is set in the Settings page.
 3. Local: The schedule will be based on the times set locally in that profile. An additional set of parameters will appear when this option is set.
-4. Sunset/Sunrise: The schedule will be based on the sunset and sunrise times based on the location set in the Settings page. It is important that the location is set there in order for this option to work.
+4. Sunset/Sunrise: The schedule will be based on the sunset and sunrise times based on the location set in the Settings page. It is important that the location is set there in order for this option to work. If using Docker it is important to set the timezone variable (see [Installation](https://github.com/chadwpalm/Lumunarr/wiki/Installation#usage)).
 
 > Note: The toggle switch on the profile card takes precedence over the schedule. If the profile switch is off it will always be off and override the schedule.
 
