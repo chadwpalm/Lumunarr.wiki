@@ -51,13 +51,13 @@ After logging in to your Plex account, you will be directed to setup your Hue br
 
 You can initiate a search for bridges by pressing the **Search** button. You will then be presented with a list of bridges that were found on your network (or no bridges found if it can't find any).
 
-> It is recommended that you assign your Hue bridge with a static IP address in your network router. This will prevent Lumunarr from failing to work if your bridge's IP address changes. If it does change, you will need to remove and re-add the bridge from the **Bridge** page. The application's ability to detect a change in your bridge's IP address and adjust it in the config file will be added in a future release.
+> It is recommended (but not required) that you assign your Hue bridge with a static IP address in your network router. As of version 1.5.0, Lumunarr will ping the set IP address of your active Hue bridge to see if it still exists at that address. If it fails, it will search the network to find a Hue bridge with the same bridge ID and reassign the IP address. This will help if you are unable to assign a static IP for the bridge in your router.
 
 Select which bridge you wish to attach to Lumunarr.
 
 > If you are unsure which bridge to choose, the bridge ID should be located on the underside of the bridge.
 
-Once the bridge is selected you will be prompted to link the bridge via the bridge's link button. After clicking the **Press Me** button on the screen you will have 10 seconds to press the link button on the Hue bridge. If you see **Lumunarr is linked to Hue Bridge** that means you have successfully linked the bridge. If at any time you wish to unlink the bridge, go back to the **Bridge** page and click **Remove Bridge**.
+Once the bridge is selected you will be prompted to link the bridge via the bridge's link button. After clicking the **Press Me** button on the screen you will have 30 seconds to press the link button on the Hue bridge. If you see **Lumunarr is linked to Hue Bridge** that means you have successfully linked the bridge. If at any time you wish to unlink the bridge, go back to the **Bridge** page and click **Remove Bridge**.
 
 ## Creating a Client Profile
 
