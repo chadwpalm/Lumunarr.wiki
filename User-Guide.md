@@ -51,7 +51,7 @@ After logging in to your Plex account, you will be directed to setup your Hue br
 
 You can initiate a search for bridges by pressing the **Search** button. You will then be presented with a list of bridges that were found on your network (or no bridges found if it can't find any).
 
-> It is recommended (but not required) that you assign your Hue bridge with a static IP address in your network router. As of version 1.5.0, Lumunarr will ping the set IP address of your active Hue bridge to see if it still exists at that address. If it fails, it will search the network to find a Hue bridge with the same bridge ID and reassign the IP address. This will help if you are unable to assign a static IP for the bridge in your router.
+> It is recommended (but not required) that you assign your Hue bridge with a static IP address in your network router. As of version 1.5.0, Lumunarr will ping the set IP address of your active Hue bridge every 15 minutes to see if it still exists at that address. If it fails, it will search the network to find a Hue bridge with the same bridge ID and reassign the IP address. This will help if you are unable to assign a static IP for the bridge in your router.
 
 Select which bridge you wish to attach to Lumunarr.
 
