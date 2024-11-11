@@ -36,8 +36,18 @@ See [Webhooks to Nowhere](https://github.com/chadwpalm/Lumunarr/wiki/User-Guide#
 
 ### Can I connect to a Hue bridge outside of my network?
 
-The short answer is no.
+The short answer is, officially no.
 
 While Philips Hue does have a Cloud API that allows users to access their bridges over the internet, the problem with Hue's OAuth (secure authorization) flow is that it requires a public-facing redirect URL after a secure token is requested. This is a singular URL that must be set up once by the developer. Since Lumunarr is a self-contained web application, there is no universal intermediary server to redirect token requests back to.
 
 Plex gets around this by sending a temporary token which is used for authentication on their servers. Signify (Philips' parent company) has no such setup available.
+
+I'm sure you can use something like a VPN or a service like TailScale to work around this, but these methods are not officially supported by the Lumunarr development team.
+
+
+***
+
+
+### Can Lumunarr be set up to use specific Plex libraries as opposed to library types like Movie or TV Show?
+
+Unfortunately, the webhooks that are sent from the Plex server do not contain information on which library the media comes from, only the library type. Therefore it is currently not possible to achieve this unless Plex decides to change the format of their webhooks.
