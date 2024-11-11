@@ -85,7 +85,7 @@ Selects the user that will control the Hue lighting on the client device. What y
 2. **Plex Home**: If you have Plex Home set up, you will also see the managed users.
 3. **Plex Server Admin**: If you are the admin to a Plex Media Server you will also see the names of all the users that have access to that server. 
 
-> Currently, Lumunarr can only access a Hue bridge that is on the same network. Sometime in the future Lumunarr will be updated to include the use of bridges outside of the network. This will allow your Plex Server users outside of the network to be able to control their own Hue lights.
+> Lumunarr can only access a Hue bridge that is on the same network.
 
 Selecting the _Any_ option will prompt you with a warning and ask for acknowledgment before proceeding (See Profile Design Tips below). Selecting _Any_ will allow Hue control from any user account on that client.
 
