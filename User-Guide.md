@@ -73,7 +73,7 @@ This is a list of clients that have been authorized by your account. (See [Plex 
 
 Clients are displayed in the format: Name (Platform) - Product, Version (Device), Created: (When Created)
 
-Clients are sorted by most recently accessed to last recently accessed.
+Clients are sorted by most recently accessed to least recently accessed.
 
 Client profiles can be disabled by turning off the switch at the lower left corner of the card. While the profile is disabled there will be no actions performed from that profile.
 
