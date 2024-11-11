@@ -29,3 +29,15 @@ Single-light options would require additional settings for brightness, color, et
 ### Why am I getting strange delays between my button actions?
 
 See [Webhooks to Nowhere](https://github.com/chadwpalm/Lumunarr/wiki/User-Guide#webhooks-to-nowhere) in the webhook section of the user guide.
+
+
+***
+
+
+### Can I connect to a Hue bridge outside of my network?
+
+The short answer is no.
+
+While Philips Hue does have a Cloud API that allows users to access their bridges over the internet, the problem with Hue's OAuth (secure authorization) flow is that it requires a public-facing redirect URL after a secure token is requested. This is a singular URL that must be set up once by the developer. Since Lumunarr is a self-contained web application, there is no universal intermediary server to redirect token requests back to.
+
+Plex gets around this by sending a temporary token which is used for authentication on their servers. Signify (Philips' parent company) has no such setup available.
