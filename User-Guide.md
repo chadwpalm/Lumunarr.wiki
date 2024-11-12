@@ -198,7 +198,7 @@ In this scenario, the starting of the trailer brings the lights to half level. P
 
 ## Server Page
 
-The **Server** page currently has two sections. These are for server-related behaviors that are not related to media playback. Unlike client profiles which deal with Hue scenes, the server behaviors only use a single light source as they are meant for alerts.
+The **Server** page currently has two sections. These are for server-related behaviors that are not related to media playback. Unlike client profiles which deal with Hue scenes, the server behaviors will use either a single light source or all the lights in a room/zone (same color) as they are meant for alerts.
 
 > Important: In order for server alerts to work, push notifications from the Plex server need to be turned on. Under your Plex server settings, in the **General** page, make sure Push Notifications is checked. This allows the Plex server to send out webhooks pertaining to playback and library statuses.
 
@@ -206,14 +206,14 @@ The **Server** page currently has two sections. These are for server-related beh
 
 This is used for indicating when a user who has library access to the Plex server starts watching media. The current two options are to either turn on a light or to blink a light.
 
-* Room: Select the room which the lights in the **Lights** selection will be grouped.
-* Light: Select the light you want to turn on or blink. If _None_ is selected then all other options will be grayed out and no lights will be affected.
-* Behavior: Choose whether the light will simply turn on or blink.
-  - Turn on: The light will turn on and stay on. If the light is already on it will change to the color and brightness parameters set below. Lumunarr will not turn it off and will need to be done by external means.
-  - Blink: The light will blink a set number of intervals then return to the state it was in before blinking.
-* Intervals: Choose how many times the light will blink. This only appears if _Behavior_ is set to _Blink_.
+* Room: Select the room/zone which the lights in the **Lights** selection will be grouped.
+* Light: Select the light you want to turn on or blink. If _None_ is selected then all other options will be grayed out and no lights will be affected. If _All_ is selected all the lights in the room/zone will be affected.
+* Behavior: Choose whether the light(s) will simply turn on or blink.
+  - Turn on: The light(s) will turn on and stay on. If the light(s) is(are) already on they will change to the color and brightness parameters set below. Lumunarr will not turn it off and will need to be done by external means.
+  - Blink: The light(s) will blink a set number of intervals then return to the state they were in before blinking.
+* Intervals: Choose how many times the light(s) will blink. This only appears if _Behavior_ is set to _Blink_.
 * Color: Choose a color from a pre-set list.
-* Brightness: Choose the brightness of the light when turned on or blinked.
+* Brightness: Choose the brightness of the light(s) when turned on or blinked.
 
 ### Library New
 
