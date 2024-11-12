@@ -102,11 +102,11 @@ Selecting the _All_ option will prompt you with a warning and ask for acknowledg
 
 ### Room
 
-Hue scenes are grouped together by Rooms. This selects the room for the scenes that will appear in the trigger selections below.
+Hue scenes are grouped together by Rooms and Zones. This selects the room or zone for the scenes that will appear in the trigger selections below.
 
 ### Triggers
 
-The remaining selections assign which Hue scenes are triggered by the Plex client's actions. As of version 1.2 you can also set the scene to off.
+The remaining selections assign which Hue scenes are triggered by the Plex client's actions. As of version 1.2.0 you can set the scene to off. As of version 1.5.0 you can select "Restore Pre-Play" in the Stop and Pause triggers. This will restore the lights to the state they were in when Play was pressed.
 
 * Play
 * Pause
