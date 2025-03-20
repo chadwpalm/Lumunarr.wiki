@@ -50,4 +50,4 @@ I'm sure you can use something like a VPN or a service like TailScale to work ar
 
 ### Can Lumunarr be set up to use specific Plex libraries as opposed to library types like Movie or TV Show?
 
-Unfortunately, the webhooks that are sent from the Plex server do not contain information on which library the media comes from, only the library type. Therefore it is currently not possible to achieve this unless Plex decides to change the format of their webhooks.
+Yes! This functionality was added in v1.5.4.
