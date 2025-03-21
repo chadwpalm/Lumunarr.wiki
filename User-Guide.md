@@ -1,6 +1,6 @@
 <img src="https://static.vecteezy.com/system/resources/previews/009/663/747/original/warning-icon-transparent-free-png.png" width=48px align="center"> Lumunarr does not support 1st Generation Hue Bridges
 
-## Installation
+## Installations
 
 If you haven't installed Lumunarr yet, head over to the [installation](https://github.com/chadwpalm/Lumunarr/wiki/Installation) page.
 
