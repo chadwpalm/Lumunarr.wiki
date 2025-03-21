@@ -63,9 +63,23 @@ Once the bridge is selected you will be prompted to link the bridge via the brid
 
 The **Client** page is where client profiles are created and stored as visual cards which can later be edited or deleted.
 
+The client profile card contains these features:
+
+- On the top right is an "X" that can be used to delete the profile.
+- The title of the profile is highest up.
+- On the bottom left is the "active" switch. This determines if the profile is active or not. When turned off the profile will be disabled and not actions will take place for that profile.
+- The double-square is the "copy" button. This will create a copy the profile, but with (copy) added to the end.
+- On the bottom right is the "edit" icon. Click this to edit the profile.
+
 ### Add New Profile
 
-To create a new profile, click the card with a plus sign in the middle. A series of selections will appear which you will need to select in order to complete creating the profile. 
+To create a new profile, click the card with a plus sign in the middle. A series of selections will appear which you will need to select in order to complete creating the profile.
+
+### Title
+
+This is the title of the client profile. It will be displayed as the title in the client card views.
+
+> The ability to add a title name was added in version 1.5.3. Previous versions used the client name as the title. It will remain that way when updating to version 1.5.3 or about until you edit the profile and alter the title name.
 
 ### Client
 
@@ -73,9 +87,7 @@ This is a list of clients that have been authorized by your account. (See [Plex 
 
 Clients are displayed in the format: Name (Platform) - Product, Version (Device), Created: (When Created)
 
-Clients are sorted by most recently accessed to least recently accessed.
-
-Client profiles can be disabled by turning off the switch at the lower left corner of the card. While the profile is disabled there will be no actions performed from that profile.
+Clients are sorted by most recently accessed to least recently accessed (not by date created or first accessed).
 
 ### User
 
@@ -85,11 +97,9 @@ Selects the user that will control the Hue lighting on the client device. What y
 2. **Plex Home**: If you have Plex Home set up, you will also see the managed users.
 3. **Plex Server Admin**: If you are the admin to a Plex Media Server you will also see the names of all the users that have access to that server. 
 
-> Lumunarr can only access a Hue bridge that is on the same network.
-
 Selecting the _Any_ option will prompt you with a warning and ask for acknowledgment before proceeding (See Profile Design Tips below). Selecting _Any_ will allow Hue control from any user account on that client.
 
-### Media
+### Media Type
 
 Selects the media library type that you wish to control Hue lighting with. The current options are:
 
@@ -100,13 +110,25 @@ Selects the media library type that you wish to control Hue lighting with. The c
 
 Selecting the _All_ option will prompt you with a warning and ask for acknowledgment before proceeding (See Profile Design Tips below). Selecting _All_ will allow Hue control for all media types on that client.
 
+### Library
+
+If Movie or TV Show was selected as the Media Type, this option will appear which will allow you to pick a library that conforms to that media type. Selecting _All_ will play from any library that conforms to that media type.
+
+> To the right of the library name is the Plex server that the library was created on. This is in case the same library name is used if you run more than one Plex server.
+
 ### Room
 
-Hue scenes are grouped together by Rooms and Zones. This selects the room or zone for the scenes that will appear in the trigger selections below.
+Hue scenes are grouped together by Rooms and Zones. This selects the Hue room or zone for the scenes that will appear in the trigger selections below.
+
+### Ignore triggers if lights in room are off
+
+If this is checked, the Play, Stop, Pause, and Resume triggers will not work if all of the lights in the selected room are off.
+
+<img src="https://static.vecteezy.com/system/resources/previews/009/663/747/original/warning-icon-transparent-free-png.png" width=48px align="center"> Be aware, if any of your triggers turn the lights off, Lumunarr will not turn them back on unless this is unchecked or you manually turn them on.
 
 ### Triggers
 
-The remaining selections assign which Hue scenes are triggered by the Plex client's actions. As of version 1.2.0 you can set the scene to off. As of version 1.5.0 you can select "Restore Pre-Play" in the Stop and Pause triggers. This will restore the lights to the state they were in when Play was pressed.
+The remaining selections assign which Hue scenes are triggered by the Plex client's actions. As of version 1.2.0 you can set the scene to off. As of version 1.5.0 you can select "Restore Pre-Play" in the Stop and Pause triggers. This will restore the lights to the state they were in when Play was pressed. This is achieved by temporarily saving a new scene for the room so that it can be quickly recalled when paused or stopped. The temporary scene is deleted when the media is stopped and the scene is recalled.
 
 * Play
 * Pause
@@ -114,9 +136,11 @@ The remaining selections assign which Hue scenes are triggered by the Plex clien
 * Stop
 * Scrobble
 
+As of version 1.5.3 you can set a pause delay. This will delay the pause action after receiving the webhook for the selected amount of time unless a resume action happens before the delay time has expired. This delay is intended for users using Plex clients that send out a pause webhook when using the seek feature.
+
 What is Scrobble?
 
-Lumunarr takes advantage of the webhook generated by the [Plex Scrobbler](https://blog.trakt.tv/plex-scrobbler-52db9b016ead). In the media world, a scrobbler is used to send information about what you’re watching, rating, and collecting from Plex to an external source (like Trakt). Since Lumunarr does not need this information, it only utilizes the trigger portion of the Plex Scrobbler.
+Lumunarr takes advantage of the webhook generated by the [Plex Scrobbler](https://forums.trakt.tv/t/plex-scrobbler/19092). In the media world, a scrobbler is used to send information about what you’re watching, rating, and collecting from Plex to an external source (like Trakt). Since Lumunarr does not need this information, it only utilizes the trigger portion of the Plex Scrobbler.
 
 **The scrobbler webhook is triggered at the point where Plex considers the video marked as played**.
 
@@ -127,7 +151,7 @@ Depending on how your Plex Media Server is set up, the point at which Plex marks
 * At final credits marker position
 * Earliest between selected threshold percentage and first credits marker
 
-> Plex introduced credits detection in PMS version 1.31.0. Video played threshold and video play completion behavior can be found in the Settings/Library section of the Plex Media server settings.
+> Plex introduced credits detection in PMS version 1.31.0. Video played threshold and video play completion behavior can be found in the Settings --> Library section of the Plex Media server settings.
 
 Using credits detection can help create a fun theater experience. See below.
 
@@ -140,8 +164,6 @@ Plex tends to send out the scrobble webhook a second or two before the credits s
 This setting controls the transition duration between scenes, allowing you to choose a time between 0.2 and 10 seconds. This will override any transition time set for the scene on the Hue bridge. Alternatively, selecting 'Default' preserves the existing transition time set on the bridge, such as one configured through another app. If no transition time is specified on the bridge for the scene, Hue's default of 0.4 seconds will apply.
 
 **Local** sets the transition time for that client profile while **Global** uses the time set in the Settings page.
-
-
 
 ### Schedule
 
@@ -156,7 +178,7 @@ A schedule window can be set as to when Lumunarr will trigger the lights. It may
 
 ### Profile Design Tips
 
-The three key elements of a profile are the _Client_, _User_, and _Media_. You cannot create two profiles that contain all three of the same selections. This would not make any sense as there would be conflicts between them.
+The three key elements of a profile are the _Client_, _User_, and _Media Type/Library_. You cannot create two profiles that contain all three of the same selections. This would not make any sense as there would be conflicts between them.
 
 You must be careful when choosing _Any_ (for **User**) and/or _All_ (for **Media**). There could be potential conflicts between the profiles resulting in unintended behavior.
 
@@ -204,7 +226,7 @@ The **Server** page currently has two sections. These are for server-related beh
 
 ### Playback Started
 
-This is used for indicating when a user who has library access to the Plex server starts watching media. The current two options are to either turn on a light or to blink a light.
+This is used for indicating when a user who has library access to the Plex server starts watching media. The current two options are to either turn on a light (or all lights in a room) or to blink a light (or all lights in a room).
 
 * Room: Select the room/zone which the lights in the **Lights** selection will be grouped.
 * Light: Select the light you want to turn on or blink. If _None_ is selected then all other options will be grayed out and no lights will be affected. If _All_ is selected all the lights in the room/zone will be affected.
@@ -219,13 +241,19 @@ This is used for indicating when a user who has library access to the Plex serve
 
 This section is used to indicate whenever a new media file has been added to the server. All light behaviors are the same as in the *Playback Started* section above.
 
+### Schedule
+
+The server behaviors can be set within a certain schedule. This helps if you don't want the lights to turn on or blink in the middle of the night.
+
+These settings are identical to the client profile schedule settings [above](https://github.com/chadwpalm/Lumunarr/wiki/User-Guide/_edit#schedule).
+
 ## Settings Page
 
 The settings page houses the Global Settings and the Geographical Location setting.
 
 ### Global Settings
 
-These are the settings that will be used if the settings within the client profiles are set to **Global**.
+These are the settings that will be used if the settings within the client profiles or settings page are set to **Global**.
 
 #### Scene Transition Time
 
