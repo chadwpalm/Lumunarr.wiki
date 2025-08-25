@@ -28,7 +28,7 @@ If you wish to control individual lights, you can simply create a scene with jus
 ***
 
 
-### Why am I getting strange delays between my button actions?
+### Why am I getting strange delays between my player actions?
 
 See [Webhooks to Nowhere](https://github.com/chadwpalm/Lumunarr/wiki/User-Guide#webhooks-to-nowhere) in the webhook section of the user guide.
 
