@@ -22,6 +22,8 @@ This idea was debated for a while during the creation of the application. In the
 
 Single-light options would require additional settings for brightness, color, etc. where a scene can be created, even for a single light, and have all of those settings stored within the scene. Ease of use was the deciding factor.
 
+If you wish to control individual lights, you can simply create a scene with just one light and use that scene in your Client profiles.
+
 
 ***
 
