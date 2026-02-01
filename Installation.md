@@ -1,5 +1,7 @@
 Lumunarr comes pre-built as a Docker image and is the preferred way to run the application, but there are also instructions included if you wish to download the source and run it natively on your device.
 
+> Note: Lumunarr has been tested and is fully supported for native and Docker installations on Linux and Windows operating systems. Use on virtualized environments—such as VMs, LXCs, or other hypervisor-based setups—may not be supported, as issues in these environments are likely to stem from the user’s setup rather than Lumunarr itself.
+
 ## Docker
 
 ### Location
@@ -66,7 +68,7 @@ If you want to use a different port to access Lumunarr you will not be able to u
 
 ## Native
 
-To run Lumunarr natively, you will need to install [Node JS](https://nodejs.org/) on to your machine. Node 18.15.0 LTS is the version this application was created to be run on, but it is possible that older versions could still work.
+To run Lumunarr natively, you will need to install [Node JS](https://nodejs.org/) on to your machine.
 
 Even though Lumunarr was meant to be ran through a Docker container, it can still be ran natively on Windows, Linux, and MacOS.
 
